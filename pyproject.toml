@@ -20,6 +20,8 @@ dependencies = ["httpx>=0.24"]
 [project.urls]
 Homepage = "https://factql.ai/?ref=pypi"
 Documentation = "https://docs.factql.ai"
+Source = "https://github.com/factql/factql-python"
+Issues = "https://github.com/factql/factql-python/issues"
 
 [dependency-groups]
 dev = ["pytest>=8", "ruff>=0.6"]
