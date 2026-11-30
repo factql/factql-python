@@ -4,7 +4,7 @@ The Python client for [FactQL](https://factql.ai/?ref=pypi). FactQL is the harne
 
 Ask a question about your data. FactQL runs the query, checks the result before you see an answer, and declines instead of guessing when it can't verify.
 
-Every answer ships with the query that ran, the rows it returned and the lineage behind it. One API call. Works with Postgres, MySQL, DuckDB, uploaded CSV and XLSX files, and PDFs with cited answers.
+Every answer comes with the query that ran, the rows it returned and the lineage behind it. One API call. Works with Postgres, MySQL, DuckDB, uploaded CSV and XLSX files, and PDFs with cited answers.
 
 Built for developers putting AI near real data: AI apps, agents and internal tools that can't afford a confident wrong number.
 
