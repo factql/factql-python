@@ -62,7 +62,7 @@ HTTP errors raise a `FactQLError`. Each one has `status`, `code` (the machine-re
 | Exception | Status | Meaning |
 |---|---|---|
 | `AuthenticationError` | 401 | The key is missing, invalid or revoked. |
-| `PaymentRequiredError` | 402 | A spend cap was reached. On the free plan the cap resets on the 1st. |
+| `PaymentRequiredError` | 402 | Your plan's questions are used up, or a spend cap was reached. The free plan's 25 questions are one-time and don't reset. |
 | `RateLimitError` | 429 | Too many requests. Wait `retry_after` seconds. |
 | `ServiceUnavailableError` | 503 | The model service is briefly unavailable. Wait `retry_after` seconds. |
 | `FactQLError` | other | For example, 403 `email_unverified`, or 422 `no_data` when the workspace has no data yet. |
